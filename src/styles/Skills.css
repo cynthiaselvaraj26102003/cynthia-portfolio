@@ -1,0 +1,311 @@
+/* ==========================
+   SKILLS SECTION
+========================== */
+
+.skills-section {
+  padding: 100px 8%;
+  background: linear-gradient(135deg, #f8fbff, #eef6ff);
+  text-align: center;
+  overflow: hidden;
+}
+
+.skills-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 15px;
+}
+
+.skills-title span {
+  color: #2563eb;
+}
+
+.skills-subtitle {
+  max-width: 700px;
+  margin: 0 auto 60px;
+  color: #6b7280;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* ==========================
+   CAROUSEL
+========================== */
+
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+  position: relative;
+}
+
+/* ==========================
+   MAIN CARD
+========================== */
+
+.main-card {
+  width: 430px;
+  background: #fff;
+  border-radius: 25px;
+  padding: 35px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+  z-index: 5;
+}
+
+.main-icon {
+  width: 90px;
+  height: 90px;
+  margin: auto;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563eb, #4f8cff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 38px;
+}
+
+.main-card h2 {
+  margin-bottom: 30px;
+  color: #1f2937;
+  font-size: 1.8rem;
+}
+
+/* ==========================
+   SIDE CARDS
+========================== */
+
+.side-card {
+  width: 220px;
+  height: 260px;
+  border-radius: 22px;
+  background: white;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, .08);
+  opacity: .65;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.side-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.side-card h3 {
+  font-size: 1.4rem;
+  color: #1f2937;
+}
+
+/* .left-card {
+  transform: rotate(-6deg);
+}
+
+.right-card {
+  transform: rotate(6deg);
+} */
+
+/* ==========================
+   SKILL BARS
+========================== */
+
+.skill {
+  margin-bottom: 22px;
+  text-align: left;
+}
+
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: .95rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.progress {
+  width: 100%;
+  height: 12px;
+  background: #e5e7eb;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #2563eb, #60a5fa);
+}
+
+/* ==========================
+   NAVIGATION BUTTONS
+========================== */
+
+.nav-btn {
+  width: 55px;
+  height: 55px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  font-size: 20px;
+  transition: .3s;
+  box-shadow: 0 10px 30px rgba(37, 99, 235, .25);
+}
+
+.nav-btn:hover {
+  background: #1d4ed8;
+  transform: scale(1.08);
+}
+
+.left-arrow {
+  margin-right: 10px;
+}
+
+.right-arrow {
+  margin-left: 10px;
+}
+
+/* ==========================
+   DOTS
+========================== */
+
+.dots {
+  margin-top: 45px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background: #cbd5e1;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.active-dot {
+  width: 34px;
+  border-radius: 50px;
+  background: #2563eb;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 992px) {
+
+  .carousel {
+    gap: 15px;
+  }
+
+  .side-card {
+    width: 170px;
+    height: 220px;
+  }
+
+  .main-card {
+    width: 360px;
+    padding: 28px;
+  }
+
+  .main-icon {
+    width: 75px;
+    height: 75px;
+    font-size: 32px;
+  }
+
+  .main-card h2 {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .skills-section {
+    padding: 80px 20px;
+  }
+
+  .skills-title {
+    font-size: 2.3rem;
+  }
+
+  .carousel {
+    flex-direction: column;
+  }
+
+  .side-card {
+    display: none;
+  }
+
+  .main-card {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .left-arrow {
+    left: 0;
+  }
+
+  .right-arrow {
+    right: 0;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .skills-title {
+    font-size: 2rem;
+  }
+
+  .skills-subtitle {
+    font-size: .95rem;
+  }
+
+  .main-card {
+    padding: 24px;
+  }
+
+  .main-icon {
+    width: 65px;
+    height: 65px;
+    font-size: 28px;
+  }
+
+  .main-card h2 {
+    font-size: 1.4rem;
+  }
+
+  .skill-header {
+    font-size: .9rem;
+  }
+
+  .nav-btn {
+    width: 45px;
+    height: 45px;
+    font-size: 16px;
+  }
+}
